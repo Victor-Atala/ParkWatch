@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.parkwatch.app-mergeDebugResources-89:/layout/fragment_profile.xml",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-mergeDebugResources-89:/layout/fragment_map.xml",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-mergeDebugResources-89:/layout/fragment_login.xml",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-mergeDebugResources-89:/layout/fragment_camera.xml",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_camera.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-mergeDebugResources-89:/layout/fragment_register.xml",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-mergeDebugResources-89:/layout/activity_main.xml",
+        "source": "com.parkwatch.app-main-92:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-mergeDebugResources-89:/layout/fragment_create_edit_report.xml",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_create_edit_report.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-mergeDebugResources-89:/layout/list_item_dropdown.xml",
+        "source": "com.parkwatch.app-main-92:/layout/list_item_dropdown.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-mergeDebugResources-89:/layout/fragment_report_detail.xml",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_report_detail.xml"
+    }
+]

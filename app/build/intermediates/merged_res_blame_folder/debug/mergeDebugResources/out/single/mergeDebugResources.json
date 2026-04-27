@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.parkwatch.app-debug-90:/xml_network_security_config.xml.flat",
+        "source": "com.parkwatch.app-main-92:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/layout_activity_main.xml.flat",
+        "source": "com.parkwatch.app-main-92:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/layout_fragment_camera.xml.flat",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_camera.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/layout_fragment_report_detail.xml.flat",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_report_detail.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/layout_fragment_register.xml.flat",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/layout_fragment_create_edit_report.xml.flat",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_create_edit_report.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/navigation_nav_graph.xml.flat",
+        "source": "com.parkwatch.app-main-92:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/layout_fragment_profile.xml.flat",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/layout_fragment_login.xml.flat",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.parkwatch.app-main-92:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.parkwatch.app-main-92:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/layout_fragment_map.xml.flat",
+        "source": "com.parkwatch.app-main-92:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.parkwatch.app-debug-90:/layout_list_item_dropdown.xml.flat",
+        "source": "com.parkwatch.app-main-92:/layout/list_item_dropdown.xml"
+    }
+]

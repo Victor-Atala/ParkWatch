@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "dae33d27-108a-4274-ba72-843cf6331076",
+    "title": "1",
+    "description": "q",
+    "category": "Vandalismo",
+    "status": "pending",
+    "latitude": 16.6153033,
+    "longitude": -93.08799499,
+    "userName": "Anónimo",
+    "photoUri": null,
+    "createdAt": "2026-04-27T22:06:39.396Z",
+    "updatedAt": "2026-04-27T22:06:39.396Z"
+  }
+]

@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.parkwatch.app-mergeDebugResources-88:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Atala\\.gradle\\caches\\transforms-4\\ad2758df5c45c9ba1762bb28e2b3ab55\\transformed\\appcompat-1.7.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}
